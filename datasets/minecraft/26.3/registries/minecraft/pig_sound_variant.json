@@ -1,0 +1,8 @@
+{
+ "id": "minecraft:pig_sound_variant",
+ "entries": [
+  "minecraft:big",
+  "minecraft:classic",
+  "minecraft:mini"
+ ]
+}

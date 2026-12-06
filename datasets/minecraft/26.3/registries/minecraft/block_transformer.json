@@ -1,0 +1,8 @@
+{
+ "id": "minecraft:block_transformer",
+ "entries": [
+  "minecraft:axe",
+  "minecraft:hoe",
+  "minecraft:shovel"
+ ]
+}

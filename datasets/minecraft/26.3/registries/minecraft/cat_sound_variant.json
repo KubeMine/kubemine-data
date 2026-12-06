@@ -1,0 +1,7 @@
+{
+ "id": "minecraft:cat_sound_variant",
+ "entries": [
+  "minecraft:classic",
+  "minecraft:royal"
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "id": "minecraft:test_instance",
+ "entries": [
+  "minecraft:always_pass"
+ ]
+}

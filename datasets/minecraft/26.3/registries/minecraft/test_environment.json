@@ -1,0 +1,6 @@
+{
+ "id": "minecraft:test_environment",
+ "entries": [
+  "minecraft:default"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "id": "minecraft:dialog",
+ "entries": [
+  "minecraft:custom_options",
+  "minecraft:quick_actions",
+  "minecraft:server_links"
+ ]
+}

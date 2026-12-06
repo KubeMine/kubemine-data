@@ -1,0 +1,7 @@
+{
+ "id": "minecraft:chicken_sound_variant",
+ "entries": [
+  "minecraft:classic",
+  "minecraft:picky"
+ ]
+}

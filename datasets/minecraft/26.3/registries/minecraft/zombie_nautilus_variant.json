@@ -1,0 +1,7 @@
+{
+ "id": "minecraft:zombie_nautilus_variant",
+ "entries": [
+  "minecraft:temperate",
+  "minecraft:warm"
+ ]
+}

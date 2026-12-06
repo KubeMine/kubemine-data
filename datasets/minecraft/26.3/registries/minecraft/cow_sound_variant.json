@@ -1,0 +1,7 @@
+{
+ "id": "minecraft:cow_sound_variant",
+ "entries": [
+  "minecraft:classic",
+  "minecraft:moody"
+ ]
+}

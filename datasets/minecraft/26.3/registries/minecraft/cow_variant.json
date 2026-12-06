@@ -1,0 +1,8 @@
+{
+ "id": "minecraft:cow_variant",
+ "entries": [
+  "minecraft:cold",
+  "minecraft:temperate",
+  "minecraft:warm"
+ ]
+}

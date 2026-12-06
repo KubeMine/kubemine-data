@@ -1,0 +1,7 @@
+{
+ "id": "minecraft:world_clock",
+ "entries": [
+  "minecraft:overworld",
+  "minecraft:the_end"
+ ]
+}
